@@ -1,7 +1,5 @@
 streamlit
 torch
 torchvision
-pillow
+Pillow
 numpy
-matplotlib
-optunastre
